@@ -1,0 +1,7 @@
+LIBRARY EasyAntiCheat_EOS
+EXPORTS
+    b_dll_ord1_init    @1 NONAME
+    b_dll_ord2_begin   @2 NONAME
+    b_dll_ord3_poll    @3 NONAME
+    b_dll_ord4_end     @4 NONAME
+    b_dll_ord5_regcb   @5 NONAME

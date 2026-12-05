@@ -1,0 +1,16 @@
+LIBRARY EasyAntiCheat_EOS_x64
+EXPORTS
+    EOS_Platform_GetAntiCheatClientInterface                @1
+    EOS_AntiCheatClient_BeginSession                        @2
+    EOS_AntiCheatClient_EndSession                          @3
+    EOS_AntiCheatClient_PollStatus                          @4
+    EOS_AntiCheatClient_ReceiveMessageFromServer            @5
+    EOS_AntiCheatClient_RegisterPeer                        @6
+    EOS_AntiCheatClient_UnregisterPeer                      @7
+    EOS_AntiCheatClient_ReceiveMessageFromPeer              @8
+    EOS_AntiCheatClient_AddNotifyClientIntegrityViolated    @9
+    EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated @10
+    EAC_Client_Init                                         @20 NONAME
+    EAC_Client_Shutdown                                     @21 NONAME
+    EAC_Client_PollStatus                                   @22 NONAME
+    EAC_Client_GetProtectedData                             @23 NONAME
